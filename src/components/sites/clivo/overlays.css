@@ -1,0 +1,175 @@
+.finder-shade {
+  position: fixed;
+  inset: 0;
+  z-index: 74;
+  background: #10151c54;
+  backdrop-filter: blur(3px);
+}
+.finder {
+  position: relative;
+  margin: 12vh auto 0;
+  width: min(620px, calc(100vw - 24px));
+  background: var(--card);
+  box-shadow:
+    var(--shadow-lg),
+    0 0 0 1px var(--line-2);
+  border-radius: 20px;
+  overflow: hidden;
+  animation: clivo-pop-in 0.26s var(--ease);
+}
+.finder-in {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--line);
+}
+.finder-in input {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--fs-lg);
+  background: none;
+  outline: none !important;
+}
+.finder-list {
+  max-height: min(56vh, 460px);
+  padding: 8px;
+  overflow: auto;
+}
+.finder-list button {
+  display: flex;
+  width: 100%;
+  gap: 12px;
+  align-items: center;
+  border-radius: 12px;
+  padding: 8px;
+  text-align: left;
+}
+.finder-list button[aria-selected="true"] {
+  background: var(--card-3);
+}
+.finder-list button > span:nth-child(2) {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  gap: 1px;
+}
+.finder-list small {
+  color: var(--muted);
+  font-size: var(--fs-xs);
+}
+.finder-list button > .ico:last-child {
+  opacity: 0;
+}
+.finder-list [aria-selected="true"] > .ico:last-child {
+  opacity: 1;
+}
+.finder-icon {
+  display: inline-grid;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--card-3);
+}
+.finder-foot {
+  display: flex;
+  gap: 14px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: var(--fs-xs);
+}
+.clivo kbd {
+  font: 600 var(--fs-xs) var(--font);
+}
+.finder kbd,
+.shortcut-list kbd {
+  border: 1px solid var(--line-2);
+  border-radius: 5px;
+  padding: 2px 6px;
+}
+.shortcut-list > div,
+.allpage-switch,
+.session-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.shortcut-list > div {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.allpages-row {
+  padding: 4px;
+  border-radius: 14px;
+}
+.allpages-row > a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 8px;
+}
+.allpages-row.is-on {
+  background: var(--accent-soft);
+}
+.allpages-subs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 2px 10px 8px 54px;
+}
+.allpages-subs a {
+  border-radius: 99px;
+  background: var(--card-3);
+  padding: 4px 9px;
+  font-size: var(--fs-xs);
+}
+.allpages-subs [aria-current] {
+  background: var(--action);
+  color: var(--action-ink);
+}
+.allpage-switch {
+  padding: 12px 8px;
+  border-top: 1px solid var(--line);
+}
+.demo-session {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 20px;
+}
+.session-card {
+  display: grid;
+  gap: 14px;
+  width: min(420px, 100%);
+  padding: 32px 28px 24px;
+  border-radius: 26px;
+}
+.session-card h1 {
+  font: 600 var(--fs-title)/1.12 var(--font-head);
+  letter-spacing: -0.025em;
+}
+.session-card .brand {
+  padding-left: 0;
+}
+.session-card .brand b {
+  display: block;
+}
+.session-options {
+  font-size: var(--fs-sm);
+}
+.password-wrap {
+  position: relative;
+}
+.password-wrap input {
+  padding-right: 40px !important;
+}
+.password-wrap button {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+}

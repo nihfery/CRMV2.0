@@ -1,0 +1,4590 @@
+{
+  "v": 1,
+  "seq": 1000,
+  "signedIn": true,
+  "me": "maya",
+  "focus": "c1",
+  "team": [
+    {
+      "id": "maya",
+      "name": "Maya Lindqvist",
+      "role": "Senior account executive",
+      "quota": 1450000,
+      "photo": "/clivo/photos/356-clivo/people/maya.jpg"
+    },
+    {
+      "id": "theo",
+      "name": "Theo Grant",
+      "role": "Account executive",
+      "quota": 1200000,
+      "photo": "/clivo/photos/356-clivo/people/theo.jpg"
+    },
+    {
+      "id": "priya",
+      "name": "Priya Raman",
+      "role": "Account executive",
+      "quota": 1200000,
+      "photo": "/clivo/photos/356-clivo/people/priya.jpg"
+    },
+    {
+      "id": "kwame",
+      "name": "Kwame Asante",
+      "role": "Account executive",
+      "quota": 1100000,
+      "photo": "/clivo/photos/356-clivo/people/kwame.jpg"
+    },
+    {
+      "id": "jonas",
+      "name": "Jonas Weber",
+      "role": "Sales engineer",
+      "quota": 900000,
+      "photo": "/clivo/photos/356-clivo/people/jonas.jpg"
+    },
+    {
+      "id": "tomas",
+      "name": "Tomas Reyes",
+      "role": "Install lead",
+      "quota": 0,
+      "photo": "/clivo/photos/356-clivo/people/tomas.jpg"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "a1",
+      "name": "Brightwater Foods",
+      "industry": "Food processing",
+      "city": "Sacramento",
+      "sites": 3,
+      "employees": 420,
+      "owner": "maya",
+      "site": "brightwaterfoods.com",
+      "starred": true,
+      "since": 1609639200000
+    },
+    {
+      "id": "a2",
+      "name": "Harborline Logistics",
+      "industry": "Warehousing",
+      "city": "Oakland",
+      "sites": 5,
+      "employees": 1200,
+      "owner": "theo",
+      "site": "harborlinelogistics.com",
+      "starred": false,
+      "since": 1654308000000
+    },
+    {
+      "id": "a3",
+      "name": "Maple & Rye Bakeries",
+      "industry": "Bakeries",
+      "city": "Portland",
+      "sites": 9,
+      "employees": 310,
+      "owner": "priya",
+      "site": "mapleryebakeries.com",
+      "starred": false,
+      "since": 1699149600000
+    },
+    {
+      "id": "a4",
+      "name": "Kiyomi Cold Storage",
+      "industry": "Cold storage",
+      "city": "Fresno",
+      "sites": 2,
+      "employees": 140,
+      "owner": "maya",
+      "site": "kiyomicoldstorage.com",
+      "starred": false,
+      "since": 1712368800000
+    },
+    {
+      "id": "a5",
+      "name": "Corwin Health",
+      "industry": "Clinics",
+      "city": "San Jose",
+      "sites": 7,
+      "employees": 860,
+      "owner": "kwame",
+      "site": "corwinhealth.com",
+      "starred": true,
+      "since": 1757210400000
+    },
+    {
+      "id": "a6",
+      "name": "Linden Court Offices",
+      "industry": "Commercial property",
+      "city": "Berkeley",
+      "sites": 4,
+      "employees": 60,
+      "owner": "jonas",
+      "site": "lindencourt.com",
+      "starred": false,
+      "since": 1612749600000
+    },
+    {
+      "id": "a7",
+      "name": "Riverbend Schools",
+      "industry": "Education",
+      "city": "Stockton",
+      "sites": 6,
+      "employees": 540,
+      "owner": "priya",
+      "site": "riverbendschools.com",
+      "starred": false,
+      "since": 1657332000000
+    },
+    {
+      "id": "a8",
+      "name": "Sora Electronics",
+      "industry": "Manufacturing",
+      "city": "Fremont",
+      "sites": 2,
+      "employees": 980,
+      "owner": "theo",
+      "site": "soraelectronics.com",
+      "starred": false,
+      "since": 1702173600000
+    },
+    {
+      "id": "a9",
+      "name": "Alder Brewing Co.",
+      "industry": "Brewing",
+      "city": "Santa Rosa",
+      "sites": 1,
+      "employees": 95,
+      "owner": "maya",
+      "site": "alderbrewing.com",
+      "starred": false,
+      "since": 1715392800000
+    },
+    {
+      "id": "a10",
+      "name": "Marshall Auto Group",
+      "industry": "Car dealerships",
+      "city": "Modesto",
+      "sites": 4,
+      "employees": 230,
+      "owner": "kwame",
+      "site": "marshallauto.com",
+      "starred": false,
+      "since": 1760234400000
+    },
+    {
+      "id": "a11",
+      "name": "Casa Verde Hotels",
+      "industry": "Hospitality",
+      "city": "Monterey",
+      "sites": 3,
+      "employees": 380,
+      "owner": "jonas",
+      "site": "casaverdehotels.com",
+      "starred": false,
+      "since": 1615600800000
+    },
+    {
+      "id": "a12",
+      "name": "Bellini Furniture Works",
+      "industry": "Manufacturing",
+      "city": "Hayward",
+      "sites": 1,
+      "employees": 160,
+      "owner": "maya",
+      "site": "bellinifurniture.com",
+      "starred": false,
+      "since": 1660442400000
+    },
+    {
+      "id": "a13",
+      "name": "Crescent Mall",
+      "industry": "Retail property",
+      "city": "Walnut Creek",
+      "sites": 1,
+      "employees": 45,
+      "owner": "theo",
+      "site": "crescentmall.com",
+      "starred": false,
+      "since": 1673748000000
+    },
+    {
+      "id": "a14",
+      "name": "Peak Fitness Clubs",
+      "industry": "Fitness",
+      "city": "San Mateo",
+      "sites": 8,
+      "employees": 300,
+      "owner": "priya",
+      "site": "peakfitness.com",
+      "starred": false,
+      "since": 1718503200000
+    },
+    {
+      "id": "a15",
+      "name": "Costa Fresh Markets",
+      "industry": "Grocery",
+      "city": "Salinas",
+      "sites": 6,
+      "employees": 720,
+      "owner": "kwame",
+      "site": "costafresh.com",
+      "starred": false,
+      "since": 1763344800000
+    },
+    {
+      "id": "a16",
+      "name": "Tanaka Precision",
+      "industry": "Machining",
+      "city": "Santa Clara",
+      "sites": 1,
+      "employees": 88,
+      "owner": "jonas",
+      "site": "tanakaprecision.com",
+      "starred": false,
+      "since": 1618711200000
+    }
+  ],
+  "contacts": [
+    {
+      "id": "c1",
+      "first": "Valeria",
+      "last": "Ortega",
+      "title": "Chief Operating Officer",
+      "account": "a1",
+      "status": "customer",
+      "sources": [
+        "referral",
+        "linkedin",
+        "event",
+        "web"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/valeria.jpg",
+      "email": "valeria@brightwaterfoods.com",
+      "phone": "+1 916 555 0242",
+      "seen": 1796213760000,
+      "owner": "maya",
+      "created": 1761708000000,
+      "starred": true,
+      "city": "Sacramento",
+      "note": "Prefers a short call before any written proposal. Board signs off capex in January."
+    },
+    {
+      "id": "c2",
+      "first": "Daniel",
+      "last": "Okoye",
+      "title": "Chief Financial Officer",
+      "account": "a2",
+      "status": "customer",
+      "sources": [
+        "partner",
+        "linkedin"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/daniel.jpg",
+      "email": "daniel.okoye@harborlinelogistics.com",
+      "phone": "+1 510 555 0279",
+      "seen": 1794283212851,
+      "owner": "theo",
+      "created": 1753932000000,
+      "starred": false,
+      "city": "Oakland"
+    },
+    {
+      "id": "c3",
+      "first": "Elliot",
+      "last": "Shaw",
+      "title": "Facilities Director",
+      "account": "a3",
+      "status": "customer",
+      "sources": [
+        "web"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/elliot.jpg",
+      "email": "elliot.shaw@mapleryebakeries.com",
+      "phone": "+1 503 555 0316",
+      "seen": 1794936263397,
+      "owner": "priya",
+      "created": 1746156000000,
+      "starred": false,
+      "city": "Portland"
+    },
+    {
+      "id": "c4",
+      "first": "Kenji",
+      "last": "Mori",
+      "title": "Operations Manager",
+      "account": "a4",
+      "status": "prospect",
+      "sources": [
+        "event",
+        "cold"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/kenji.jpg",
+      "email": "kenji@kiyomicoldstorage.com",
+      "phone": "+1 559 555 0353",
+      "seen": 1794317094906,
+      "owner": "maya",
+      "created": 1784172000000,
+      "starred": false,
+      "city": "Fresno"
+    },
+    {
+      "id": "c5",
+      "first": "Amara",
+      "last": "Nwosu",
+      "title": "Sustainability Lead",
+      "account": "a5",
+      "status": "customer",
+      "sources": [
+        "linkedin",
+        "web"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/amara.jpg",
+      "email": "amara.nwosu@corwinhealth.com",
+      "phone": "+1 408 555 0390",
+      "seen": 1794949096126,
+      "owner": "kwame",
+      "created": 1778124000000,
+      "starred": true,
+      "city": "San Jose"
+    },
+    {
+      "id": "c6",
+      "first": "Claire",
+      "last": "Dubois",
+      "title": "Property Manager",
+      "account": "a6",
+      "status": "prospect",
+      "sources": [
+        "referral"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/claire.jpg",
+      "email": "claire.dubois@lindencourt.com",
+      "phone": "+1 510 555 0427",
+      "seen": 1796049936408,
+      "owner": "jonas",
+      "created": 1793071200000,
+      "starred": false,
+      "city": "Berkeley"
+    },
+    {
+      "id": "c7",
+      "first": "Grace",
+      "last": "Adeyemi",
+      "title": "Head of Operations",
+      "account": "a7",
+      "status": "customer",
+      "sources": [
+        "partner",
+        "event"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/grace.jpg",
+      "email": "grace@riverbendschools.com",
+      "phone": "+1 209 555 0464",
+      "seen": 1795116696170,
+      "owner": "priya",
+      "created": 1795922400000,
+      "starred": false,
+      "city": "Stockton"
+    },
+    {
+      "id": "c8",
+      "first": "Hye-jin",
+      "last": "Cho",
+      "title": "Procurement Lead",
+      "account": "a8",
+      "status": "prospect",
+      "sources": [
+        "linkedin"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/hyejin.jpg",
+      "email": "hyejin.cho@soraelectronics.com",
+      "phone": "+1 510 555 0501",
+      "seen": 1794823451856,
+      "owner": "theo",
+      "created": 1789788000000,
+      "starred": false,
+      "city": "Fremont"
+    },
+    {
+      "id": "c9",
+      "first": "Lena",
+      "last": "Fischer",
+      "title": "Plant Manager",
+      "account": "a9",
+      "status": "customer",
+      "sources": [
+        "web",
+        "referral"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/lena.jpg",
+      "email": "lena.fischer@alderbrewing.com",
+      "phone": "+1 707 555 0538",
+      "seen": 1796118850611,
+      "owner": "maya",
+      "created": 1779506400000,
+      "starred": false,
+      "city": "Santa Rosa"
+    },
+    {
+      "id": "c10",
+      "first": "Leo",
+      "last": "Marshall",
+      "title": "Owner",
+      "account": "a10",
+      "status": "prospect",
+      "sources": [
+        "cold"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/leo.jpg",
+      "email": "leo@marshallauto.com",
+      "phone": "+1 209 555 0575",
+      "seen": 1795702518450,
+      "owner": "kwame",
+      "created": 1795663200000,
+      "starred": false,
+      "city": "Modesto"
+    },
+    {
+      "id": "c11",
+      "first": "Lucía",
+      "last": "Navarro",
+      "title": "Director of Properties",
+      "account": "a11",
+      "status": "customer",
+      "sources": [
+        "event",
+        "linkedin"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/lucia.jpg",
+      "email": "lucia.navarro@casaverdehotels.com",
+      "phone": "+1 831 555 0612",
+      "seen": 1794933130025,
+      "owner": "jonas",
+      "created": 1788751200000,
+      "starred": true,
+      "city": "Monterey"
+    },
+    {
+      "id": "c12",
+      "first": "Marco",
+      "last": "Bellini",
+      "title": "General Manager",
+      "account": "a12",
+      "status": "lead",
+      "sources": [
+        "web"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/marco.jpg",
+      "email": "marco.bellini@bellinifurniture.com",
+      "phone": "",
+      "seen": 1794003814850,
+      "owner": "maya",
+      "created": 1796233440000,
+      "starred": false,
+      "city": "Hayward"
+    },
+    {
+      "id": "c13",
+      "first": "Omar",
+      "last": "Haddad",
+      "title": "Facilities Manager",
+      "account": "a13",
+      "status": "lead",
+      "sources": [
+        "cold",
+        "linkedin"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/omar.jpg",
+      "email": "omar@crescentmall.com",
+      "phone": "+1 925 555 0686",
+      "seen": 1794814960851,
+      "owner": "theo",
+      "created": 1796147040000,
+      "starred": false,
+      "city": "Walnut Creek"
+    },
+    {
+      "id": "c14",
+      "first": "Sana",
+      "last": "Qureshi",
+      "title": "Chief Financial Officer",
+      "account": "a14",
+      "status": "prospect",
+      "sources": [
+        "partner"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/sana.jpg",
+      "email": "sana.qureshi@peakfitness.com",
+      "phone": "+1 650 555 0723",
+      "seen": 1794493246896,
+      "owner": "priya",
+      "created": 1790133600000,
+      "starred": false,
+      "city": "San Mateo"
+    },
+    {
+      "id": "c15",
+      "first": "Rafael",
+      "last": "Costa",
+      "title": "Operations Director",
+      "account": "a15",
+      "status": "customer",
+      "sources": [
+        "referral",
+        "event"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/rafael.jpg",
+      "email": "rafael.costa@costafresh.com",
+      "phone": "+1 831 555 0760",
+      "seen": 1794738301447,
+      "owner": "kwame",
+      "created": 1792552800000,
+      "starred": true,
+      "city": "Salinas"
+    },
+    {
+      "id": "c16",
+      "first": "Aiko",
+      "last": "Tanaka",
+      "title": "Plant Engineer",
+      "account": "a16",
+      "status": "lead",
+      "sources": [
+        "web",
+        "linkedin"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/aiko.jpg",
+      "email": "aiko@tanakaprecision.com",
+      "phone": "",
+      "seen": 1794652199598,
+      "owner": "jonas",
+      "created": 1796060640000,
+      "starred": false,
+      "city": "Santa Clara"
+    },
+    {
+      "id": "c17",
+      "first": "Mateo",
+      "last": "Silva",
+      "title": "Energy Manager",
+      "account": "a1",
+      "status": "customer",
+      "sources": [
+        "web"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/mateo.jpg",
+      "email": "mateo.silva@brightwaterfoods.com",
+      "phone": "+1 916 555 0834",
+      "seen": 1795593482319,
+      "owner": "maya",
+      "created": 1789701600000,
+      "starred": false,
+      "city": "Sacramento"
+    },
+    {
+      "id": "c18",
+      "first": "Sofia",
+      "last": "Lund",
+      "title": "Finance Manager",
+      "account": "a5",
+      "status": "customer",
+      "sources": [
+        "linkedin"
+      ],
+      "photo": "/clivo/photos/356-clivo/people/sofia.jpg",
+      "email": "sofia.lund@corwinhealth.com",
+      "phone": "+1 408 555 0871",
+      "seen": 1794738698989,
+      "owner": "kwame",
+      "created": 1776914400000,
+      "starred": false,
+      "city": "San Jose"
+    }
+  ],
+  "deals": [
+    {
+      "id": "d1",
+      "name": "Rooftop array · Plant 2",
+      "account": "a1",
+      "contact": "c1",
+      "product": "rooftop",
+      "stage": "negotiation",
+      "value": 112500,
+      "kw": 420,
+      "owner": "maya",
+      "created": 1791082800000,
+      "close": 1796878800000,
+      "team": [
+        "maya",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false,
+      "note": "Structural survey cleared. Waiting on the utility interconnect quote."
+    },
+    {
+      "id": "d2",
+      "name": "Battery retrofit",
+      "account": "a1",
+      "contact": "c1",
+      "product": "battery",
+      "stage": "proposal",
+      "value": 213000,
+      "kw": 860,
+      "owner": "maya",
+      "created": 1792119600000,
+      "close": 1799816400000,
+      "team": [
+        "maya",
+        "jonas",
+        "theo",
+        "tomas"
+      ],
+      "starred": true
+    },
+    {
+      "id": "d3",
+      "name": "Carport canopy pilot",
+      "account": "a1",
+      "contact": "c1",
+      "product": "carport",
+      "stage": "won",
+      "value": 21000,
+      "kw": 64,
+      "owner": "maya",
+      "created": 1791774000000,
+      "close": 1794470400000,
+      "team": [
+        "maya",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d4",
+      "name": "EV charging hub",
+      "account": "a1",
+      "contact": "c17",
+      "product": "ev",
+      "stage": "survey",
+      "value": 41600,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1794366000000,
+      "close": 1800334800000,
+      "team": [
+        "maya",
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d5",
+      "name": "Energy audit bundle",
+      "account": "a1",
+      "contact": "c1",
+      "product": "audit",
+      "stage": "won",
+      "value": 3140,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1790910000000,
+      "close": 1793606400000,
+      "team": [
+        "maya",
+        "jonas",
+        "kwame"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d6",
+      "name": "Service plan renewal",
+      "account": "a1",
+      "contact": "c1",
+      "product": "service",
+      "stage": "qualified",
+      "value": 12350,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1790910000000,
+      "close": 1800853200000,
+      "team": [
+        "maya",
+        "tomas",
+        "priya"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d7",
+      "name": "Rooftop array · Plant 3",
+      "account": "a1",
+      "contact": "c1",
+      "product": "rooftop",
+      "stage": "lead",
+      "value": 96800,
+      "kw": 360,
+      "owner": "maya",
+      "created": 1795143600000,
+      "close": 1798434000000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d8",
+      "name": "Warehouse roof array",
+      "account": "a2",
+      "contact": "c2",
+      "product": "rooftop",
+      "stage": "lead",
+      "value": 50500,
+      "kw": 194,
+      "owner": "theo",
+      "created": 1792614546506,
+      "close": 1801717898365,
+      "team": [
+        "theo",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d9",
+      "name": "EV charging hub",
+      "account": "a3",
+      "contact": "c3",
+      "product": "ev",
+      "stage": "qualified",
+      "value": 35900,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1789248625820,
+      "close": 1800654050315,
+      "team": [
+        "priya",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d10",
+      "name": "Energy audit",
+      "account": "a3",
+      "contact": "c3",
+      "product": "audit",
+      "stage": "proposal",
+      "value": 18680,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1788869594134,
+      "close": 1802292290754,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d11",
+      "name": "Rooftop array",
+      "account": "a4",
+      "contact": "c4",
+      "product": "rooftop",
+      "stage": "survey",
+      "value": 103640,
+      "kw": 399,
+      "owner": "maya",
+      "created": 1791562468558,
+      "close": 1801044170111,
+      "team": [
+        "maya",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d12",
+      "name": "Carport canopy",
+      "account": "a4",
+      "contact": "c4",
+      "product": "carport",
+      "stage": "negotiation",
+      "value": 148380,
+      "kw": 571,
+      "owner": "maya",
+      "created": 1789311908491,
+      "close": 1805592045173,
+      "team": [
+        "maya",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d13",
+      "name": "O&M contract",
+      "account": "a4",
+      "contact": "c4",
+      "product": "service",
+      "stage": "qualified",
+      "value": 46320,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1789499595553,
+      "close": 1803744627512,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d14",
+      "name": "Fleet charging bays",
+      "account": "a5",
+      "contact": "c5",
+      "product": "ev",
+      "stage": "proposal",
+      "value": 7690,
+      "kw": 0,
+      "owner": "kwame",
+      "created": 1794403160695,
+      "close": 1800072408770,
+      "team": [
+        "kwame",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d15",
+      "name": "Main site rooftop",
+      "account": "a6",
+      "contact": "c6",
+      "product": "rooftop",
+      "stage": "negotiation",
+      "value": 69340,
+      "kw": 267,
+      "owner": "jonas",
+      "created": 1789109624061,
+      "close": 1800074446569,
+      "team": [
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d16",
+      "name": "Carport canopy",
+      "account": "a6",
+      "contact": "c6",
+      "product": "carport",
+      "stage": "qualified",
+      "value": 214210,
+      "kw": 824,
+      "owner": "jonas",
+      "created": 1790170646196,
+      "close": 1801687251163,
+      "team": [
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d17",
+      "name": "Fleet charging bays",
+      "account": "a7",
+      "contact": "c7",
+      "product": "ev",
+      "stage": "lead",
+      "value": 24320,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1793673858900,
+      "close": 1800574353270,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d18",
+      "name": "Load study",
+      "account": "a7",
+      "contact": "c7",
+      "product": "audit",
+      "stage": "survey",
+      "value": 28720,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1792154728618,
+      "close": 1799897284409,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d19",
+      "name": "Battery retrofit",
+      "account": "a7",
+      "contact": "c7",
+      "product": "battery",
+      "stage": "negotiation",
+      "value": 162770,
+      "kw": 626,
+      "owner": "priya",
+      "created": 1793918570279,
+      "close": 1804869732810,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d20",
+      "name": "Main site rooftop",
+      "account": "a8",
+      "contact": "c8",
+      "product": "rooftop",
+      "stage": "qualified",
+      "value": 215910,
+      "kw": 830,
+      "owner": "theo",
+      "created": 1790900678141,
+      "close": 1802925589610,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d21",
+      "name": "EV charging hub",
+      "account": "a9",
+      "contact": "c9",
+      "product": "ev",
+      "stage": "survey",
+      "value": 32100,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1791144963041,
+      "close": 1804145104451,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d22",
+      "name": "Energy audit",
+      "account": "a9",
+      "contact": "c9",
+      "product": "audit",
+      "stage": "negotiation",
+      "value": 9770,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1790646810659,
+      "close": 1798032278298,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d23",
+      "name": "Rooftop array",
+      "account": "a10",
+      "contact": "c10",
+      "product": "rooftop",
+      "stage": "proposal",
+      "value": 75110,
+      "kw": 289,
+      "owner": "kwame",
+      "created": 1793831118552,
+      "close": 1803170129573,
+      "team": [
+        "kwame",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d24",
+      "name": "Staff car park canopy",
+      "account": "a10",
+      "contact": "c10",
+      "product": "carport",
+      "stage": "lead",
+      "value": 132390,
+      "kw": 509,
+      "owner": "kwame",
+      "created": 1795570083975,
+      "close": 1804133741696,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d25",
+      "name": "Service plan",
+      "account": "a10",
+      "contact": "c10",
+      "product": "service",
+      "stage": "survey",
+      "value": 15030,
+      "kw": 0,
+      "owner": "kwame",
+      "created": 1789085440506,
+      "close": 1798040293562,
+      "team": [
+        "kwame",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d26",
+      "name": "EV charging hub",
+      "account": "a11",
+      "contact": "c11",
+      "product": "ev",
+      "stage": "negotiation",
+      "value": 32780,
+      "kw": 0,
+      "owner": "jonas",
+      "created": 1794125557270,
+      "close": 1805666566004,
+      "team": [
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d27",
+      "name": "Rooftop array",
+      "account": "a12",
+      "contact": "c12",
+      "product": "rooftop",
+      "stage": "lead",
+      "value": 119240,
+      "kw": 459,
+      "owner": "maya",
+      "created": 1790629385883,
+      "close": 1799867527146,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d28",
+      "name": "Staff car park canopy",
+      "account": "a12",
+      "contact": "c12",
+      "product": "carport",
+      "stage": "survey",
+      "value": 69230,
+      "kw": 266,
+      "owner": "maya",
+      "created": 1795465370108,
+      "close": 1802551816825,
+      "team": [
+        "maya",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d29",
+      "name": "EV charging hub",
+      "account": "a13",
+      "contact": "c13",
+      "product": "ev",
+      "stage": "qualified",
+      "value": 42460,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1791335512306,
+      "close": 1799537157814,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d30",
+      "name": "Energy audit",
+      "account": "a13",
+      "contact": "c13",
+      "product": "audit",
+      "stage": "proposal",
+      "value": 8220,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1792582147223,
+      "close": 1804708020850,
+      "team": [
+        "theo",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d31",
+      "name": "Peak-shaving battery",
+      "account": "a13",
+      "contact": "c13",
+      "product": "battery",
+      "stage": "lead",
+      "value": 68340,
+      "kw": 263,
+      "owner": "theo",
+      "created": 1793913123067,
+      "close": 1802585706932,
+      "team": [
+        "theo",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d32",
+      "name": "Rooftop array",
+      "account": "a14",
+      "contact": "c14",
+      "product": "rooftop",
+      "stage": "survey",
+      "value": 190460,
+      "kw": 733,
+      "owner": "priya",
+      "created": 1793250985331,
+      "close": 1800734797940,
+      "team": [
+        "priya",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d33",
+      "name": "EV charging hub",
+      "account": "a15",
+      "contact": "c15",
+      "product": "ev",
+      "stage": "proposal",
+      "value": 42310,
+      "kw": 0,
+      "owner": "kwame",
+      "created": 1794518041049,
+      "close": 1798961173192,
+      "team": [
+        "kwame",
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d34",
+      "name": "Energy audit",
+      "account": "a15",
+      "contact": "c15",
+      "product": "audit",
+      "stage": "lead",
+      "value": 27270,
+      "kw": 0,
+      "owner": "kwame",
+      "created": 1793563428234,
+      "close": 1806255721722,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d35",
+      "name": "Rooftop array",
+      "account": "a16",
+      "contact": "c16",
+      "product": "rooftop",
+      "stage": "negotiation",
+      "value": 210110,
+      "kw": 808,
+      "owner": "jonas",
+      "created": 1789185292811,
+      "close": 1796983568010,
+      "team": [
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d36",
+      "name": "Staff car park canopy",
+      "account": "a16",
+      "contact": "c16",
+      "product": "carport",
+      "stage": "qualified",
+      "value": 172540,
+      "kw": 664,
+      "owner": "jonas",
+      "created": 1792400086444,
+      "close": 1797192611828,
+      "team": [
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d37",
+      "name": "Service plan",
+      "account": "a16",
+      "contact": "c16",
+      "product": "service",
+      "stage": "proposal",
+      "value": 48120,
+      "kw": 0,
+      "owner": "jonas",
+      "created": 1789195734072,
+      "close": 1802892593509,
+      "team": [
+        "jonas",
+        "tomas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d38",
+      "name": "Service plan",
+      "account": "a5",
+      "contact": "c5",
+      "product": "service",
+      "stage": "won",
+      "value": 13720,
+      "kw": 0,
+      "owner": "kwame",
+      "created": 1762234660628,
+      "close": 1767686400000,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d39",
+      "name": "Rooftop array",
+      "account": "a6",
+      "contact": "c6",
+      "product": "rooftop",
+      "stage": "won",
+      "value": 169090,
+      "kw": 650,
+      "owner": "jonas",
+      "created": 1762632845012,
+      "close": 1768032000000,
+      "team": [
+        "jonas",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d40",
+      "name": "Battery retrofit",
+      "account": "a3",
+      "contact": "c3",
+      "product": "battery",
+      "stage": "won",
+      "value": 76420,
+      "kw": 294,
+      "owner": "priya",
+      "created": 1764824706532,
+      "close": 1769500800000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d41",
+      "name": "O&M contract",
+      "account": "a13",
+      "contact": "c13",
+      "product": "service",
+      "stage": "won",
+      "value": 22290,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1766103594020,
+      "close": 1768032000000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d42",
+      "name": "Main site rooftop",
+      "account": "a12",
+      "contact": "c12",
+      "product": "rooftop",
+      "stage": "won",
+      "value": 144700,
+      "kw": 557,
+      "owner": "maya",
+      "created": 1767709315059,
+      "close": 1772179200000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d43",
+      "name": "Warehouse roof array",
+      "account": "a5",
+      "contact": "c5",
+      "product": "rooftop",
+      "stage": "won",
+      "value": 97920,
+      "kw": 377,
+      "owner": "kwame",
+      "created": 1764399720118,
+      "close": 1770796800000,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d44",
+      "name": "Service plan",
+      "account": "a2",
+      "contact": "c2",
+      "product": "service",
+      "stage": "lost",
+      "value": 29560,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1768545460631,
+      "close": 1772179200000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d45",
+      "name": "O&M contract",
+      "account": "a2",
+      "contact": "c2",
+      "product": "service",
+      "stage": "won",
+      "value": 16530,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1767585607620,
+      "close": 1771228800000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d46",
+      "name": "Carport canopy",
+      "account": "a12",
+      "contact": "c12",
+      "product": "carport",
+      "stage": "won",
+      "value": 60110,
+      "kw": 231,
+      "owner": "maya",
+      "created": 1764894015971,
+      "close": 1770796800000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d47",
+      "name": "O&M contract",
+      "account": "a8",
+      "contact": "c8",
+      "product": "service",
+      "stage": "won",
+      "value": 14230,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1769323215236,
+      "close": 1772179200000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d48",
+      "name": "O&M contract",
+      "account": "a3",
+      "contact": "c3",
+      "product": "service",
+      "stage": "won",
+      "value": 15900,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1766016201281,
+      "close": 1770105600000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d49",
+      "name": "Fleet charging bays",
+      "account": "a9",
+      "contact": "c9",
+      "product": "ev",
+      "stage": "won",
+      "value": 29470,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1767190644310,
+      "close": 1774166400000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d50",
+      "name": "Peak-shaving battery",
+      "account": "a12",
+      "contact": "c12",
+      "product": "battery",
+      "stage": "won",
+      "value": 154250,
+      "kw": 593,
+      "owner": "maya",
+      "created": 1769243756319,
+      "close": 1772697600000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d51",
+      "name": "Peak-shaving battery",
+      "account": "a6",
+      "contact": "c6",
+      "product": "battery",
+      "stage": "won",
+      "value": 120670,
+      "kw": 464,
+      "owner": "jonas",
+      "created": 1767625424961,
+      "close": 1773561600000,
+      "team": [
+        "jonas",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d52",
+      "name": "Battery retrofit",
+      "account": "a5",
+      "contact": "c5",
+      "product": "battery",
+      "stage": "won",
+      "value": 65600,
+      "kw": 252,
+      "owner": "kwame",
+      "created": 1766669495910,
+      "close": 1772697600000,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d53",
+      "name": "O&M contract",
+      "account": "a7",
+      "contact": "c7",
+      "product": "service",
+      "stage": "won",
+      "value": 25230,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1772765923411,
+      "close": 1776067200000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d54",
+      "name": "Battery retrofit",
+      "account": "a16",
+      "contact": "c16",
+      "product": "battery",
+      "stage": "won",
+      "value": 106960,
+      "kw": 411,
+      "owner": "jonas",
+      "created": 1770861950429,
+      "close": 1776672000000,
+      "team": [
+        "jonas",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d55",
+      "name": "Load study",
+      "account": "a3",
+      "contact": "c3",
+      "product": "audit",
+      "stage": "lost",
+      "value": 8090,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1773153272826,
+      "close": 1776412800000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d56",
+      "name": "Load study",
+      "account": "a12",
+      "contact": "c12",
+      "product": "audit",
+      "stage": "won",
+      "value": 28980,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1773588161857,
+      "close": 1776672000000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d57",
+      "name": "Load study",
+      "account": "a13",
+      "contact": "c13",
+      "product": "audit",
+      "stage": "won",
+      "value": 8060,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1770997030293,
+      "close": 1775721600000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d58",
+      "name": "Energy audit",
+      "account": "a7",
+      "contact": "c7",
+      "product": "audit",
+      "stage": "won",
+      "value": 21530,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1773767286904,
+      "close": 1776585600000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d59",
+      "name": "Peak-shaving battery",
+      "account": "a4",
+      "contact": "c4",
+      "product": "battery",
+      "stage": "won",
+      "value": 77000,
+      "kw": 296,
+      "owner": "maya",
+      "created": 1770082269036,
+      "close": 1775116800000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d60",
+      "name": "O&M contract",
+      "account": "a3",
+      "contact": "c3",
+      "product": "service",
+      "stage": "won",
+      "value": 28690,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1772110734831,
+      "close": 1778054400000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d61",
+      "name": "Energy audit",
+      "account": "a12",
+      "contact": "c12",
+      "product": "audit",
+      "stage": "won",
+      "value": 28390,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1771686393285,
+      "close": 1778918400000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d62",
+      "name": "Fleet charging bays",
+      "account": "a15",
+      "contact": "c15",
+      "product": "ev",
+      "stage": "won",
+      "value": 18530,
+      "kw": 0,
+      "owner": "kwame",
+      "created": 1774316359563,
+      "close": 1779350400000,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d63",
+      "name": "Energy audit",
+      "account": "a11",
+      "contact": "c11",
+      "product": "audit",
+      "stage": "won",
+      "value": 16220,
+      "kw": 0,
+      "owner": "jonas",
+      "created": 1770891861832,
+      "close": 1778486400000,
+      "team": [
+        "jonas",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d64",
+      "name": "Load study",
+      "account": "a8",
+      "contact": "c8",
+      "product": "audit",
+      "stage": "won",
+      "value": 30310,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1771931256788,
+      "close": 1778400000000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d65",
+      "name": "Carport canopy",
+      "account": "a4",
+      "contact": "c4",
+      "product": "carport",
+      "stage": "won",
+      "value": 159520,
+      "kw": 614,
+      "owner": "maya",
+      "created": 1771381438163,
+      "close": 1778918400000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d66",
+      "name": "Battery retrofit",
+      "account": "a13",
+      "contact": "c13",
+      "product": "battery",
+      "stage": "won",
+      "value": 92130,
+      "kw": 354,
+      "owner": "theo",
+      "created": 1773612473734,
+      "close": 1780819200000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d67",
+      "name": "Staff car park canopy",
+      "account": "a4",
+      "contact": "c4",
+      "product": "carport",
+      "stage": "won",
+      "value": 131110,
+      "kw": 504,
+      "owner": "maya",
+      "created": 1774156393138,
+      "close": 1780992000000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d68",
+      "name": "EV charging hub",
+      "account": "a2",
+      "contact": "c2",
+      "product": "ev",
+      "stage": "won",
+      "value": 18520,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1775010128377,
+      "close": 1782201600000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d69",
+      "name": "Staff car park canopy",
+      "account": "a14",
+      "contact": "c14",
+      "product": "carport",
+      "stage": "won",
+      "value": 131960,
+      "kw": 508,
+      "owner": "priya",
+      "created": 1780188414330,
+      "close": 1782028800000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d70",
+      "name": "Peak-shaving battery",
+      "account": "a15",
+      "contact": "c15",
+      "product": "battery",
+      "stage": "won",
+      "value": 35010,
+      "kw": 135,
+      "owner": "kwame",
+      "created": 1778185407480,
+      "close": 1781337600000,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d71",
+      "name": "Load study",
+      "account": "a1",
+      "contact": "c1",
+      "product": "audit",
+      "stage": "won",
+      "value": 10830,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1775279101422,
+      "close": 1782979200000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d72",
+      "name": "Staff car park canopy",
+      "account": "a12",
+      "contact": "c12",
+      "product": "carport",
+      "stage": "won",
+      "value": 172420,
+      "kw": 663,
+      "owner": "maya",
+      "created": 1776960850467,
+      "close": 1783324800000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d73",
+      "name": "Staff car park canopy",
+      "account": "a1",
+      "contact": "c1",
+      "product": "carport",
+      "stage": "won",
+      "value": 30140,
+      "kw": 116,
+      "owner": "maya",
+      "created": 1781894811572,
+      "close": 1784793600000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d74",
+      "name": "Battery retrofit",
+      "account": "a9",
+      "contact": "c9",
+      "product": "battery",
+      "stage": "lost",
+      "value": 75620,
+      "kw": 291,
+      "owner": "maya",
+      "created": 1776783985439,
+      "close": 1783152000000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d75",
+      "name": "Fleet charging bays",
+      "account": "a15",
+      "contact": "c15",
+      "product": "ev",
+      "stage": "won",
+      "value": 15650,
+      "kw": 0,
+      "owner": "kwame",
+      "created": 1781076432766,
+      "close": 1787472000000,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d76",
+      "name": "Fleet charging bays",
+      "account": "a13",
+      "contact": "c13",
+      "product": "ev",
+      "stage": "won",
+      "value": 29690,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1783142767899,
+      "close": 1787731200000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d77",
+      "name": "Energy audit",
+      "account": "a12",
+      "contact": "c12",
+      "product": "audit",
+      "stage": "won",
+      "value": 7920,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1779558171582,
+      "close": 1786867200000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d78",
+      "name": "Load study",
+      "account": "a12",
+      "contact": "c12",
+      "product": "audit",
+      "stage": "lost",
+      "value": 22190,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1780140383890,
+      "close": 1785916800000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d79",
+      "name": "EV charging hub",
+      "account": "a10",
+      "contact": "c10",
+      "product": "ev",
+      "stage": "won",
+      "value": 32250,
+      "kw": 0,
+      "owner": "kwame",
+      "created": 1781098548735,
+      "close": 1785830400000,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d80",
+      "name": "O&M contract",
+      "account": "a7",
+      "contact": "c7",
+      "product": "service",
+      "stage": "won",
+      "value": 11750,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1781881425306,
+      "close": 1786435200000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d81",
+      "name": "Warehouse roof array",
+      "account": "a6",
+      "contact": "c6",
+      "product": "rooftop",
+      "stage": "won",
+      "value": 176970,
+      "kw": 681,
+      "owner": "jonas",
+      "created": 1780747543244,
+      "close": 1786867200000,
+      "team": [
+        "jonas",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d82",
+      "name": "Peak-shaving battery",
+      "account": "a8",
+      "contact": "c8",
+      "product": "battery",
+      "stage": "won",
+      "value": 70830,
+      "kw": 272,
+      "owner": "theo",
+      "created": 1781454796392,
+      "close": 1789113600000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d83",
+      "name": "Carport canopy",
+      "account": "a9",
+      "contact": "c9",
+      "product": "carport",
+      "stage": "won",
+      "value": 91520,
+      "kw": 352,
+      "owner": "maya",
+      "created": 1781718174224,
+      "close": 1788768000000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d84",
+      "name": "Battery retrofit",
+      "account": "a4",
+      "contact": "c4",
+      "product": "battery",
+      "stage": "won",
+      "value": 172530,
+      "kw": 664,
+      "owner": "maya",
+      "created": 1781837725096,
+      "close": 1788854400000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d85",
+      "name": "O&M contract",
+      "account": "a8",
+      "contact": "c8",
+      "product": "service",
+      "stage": "won",
+      "value": 16280,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1785469856552,
+      "close": 1789545600000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d86",
+      "name": "O&M contract",
+      "account": "a1",
+      "contact": "c1",
+      "product": "service",
+      "stage": "won",
+      "value": 32530,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1786108543136,
+      "close": 1788422400000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d87",
+      "name": "Energy audit",
+      "account": "a4",
+      "contact": "c4",
+      "product": "audit",
+      "stage": "won",
+      "value": 6670,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1787559877528,
+      "close": 1789632000000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d88",
+      "name": "Peak-shaving battery",
+      "account": "a5",
+      "contact": "c5",
+      "product": "battery",
+      "stage": "won",
+      "value": 66820,
+      "kw": 257,
+      "owner": "kwame",
+      "created": 1785936809053,
+      "close": 1789286400000,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d89",
+      "name": "Carport canopy",
+      "account": "a1",
+      "contact": "c1",
+      "product": "carport",
+      "stage": "won",
+      "value": 128320,
+      "kw": 494,
+      "owner": "maya",
+      "created": 1786104603833,
+      "close": 1791705600000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d90",
+      "name": "Peak-shaving battery",
+      "account": "a11",
+      "contact": "c11",
+      "product": "battery",
+      "stage": "won",
+      "value": 112630,
+      "kw": 433,
+      "owner": "jonas",
+      "created": 1786629013012,
+      "close": 1791360000000,
+      "team": [
+        "jonas",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d91",
+      "name": "Warehouse roof array",
+      "account": "a9",
+      "contact": "c9",
+      "product": "rooftop",
+      "stage": "won",
+      "value": 133250,
+      "kw": 513,
+      "owner": "maya",
+      "created": 1783932816522,
+      "close": 1791014400000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d92",
+      "name": "Carport canopy",
+      "account": "a9",
+      "contact": "c9",
+      "product": "carport",
+      "stage": "lost",
+      "value": 63010,
+      "kw": 242,
+      "owner": "maya",
+      "created": 1788589790870,
+      "close": 1792051200000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d93",
+      "name": "Carport canopy",
+      "account": "a9",
+      "contact": "c9",
+      "product": "carport",
+      "stage": "won",
+      "value": 163430,
+      "kw": 629,
+      "owner": "maya",
+      "created": 1789869205780,
+      "close": 1792828800000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d94",
+      "name": "Fleet charging bays",
+      "account": "a8",
+      "contact": "c8",
+      "product": "ev",
+      "stage": "won",
+      "value": 27220,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1788702687759,
+      "close": 1790928000000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d95",
+      "name": "Energy audit",
+      "account": "a14",
+      "contact": "c14",
+      "product": "audit",
+      "stage": "won",
+      "value": 21470,
+      "kw": 0,
+      "owner": "priya",
+      "created": 1789493677593,
+      "close": 1795161600000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d96",
+      "name": "O&M contract",
+      "account": "a1",
+      "contact": "c1",
+      "product": "service",
+      "stage": "won",
+      "value": 4330,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1792952618035,
+      "close": 1795075200000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d97",
+      "name": "Fleet charging bays",
+      "account": "a12",
+      "contact": "c12",
+      "product": "ev",
+      "stage": "won",
+      "value": 4070,
+      "kw": 0,
+      "owner": "maya",
+      "created": 1790912525290,
+      "close": 1795075200000,
+      "team": [
+        "maya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d98",
+      "name": "Carport canopy",
+      "account": "a3",
+      "contact": "c3",
+      "product": "carport",
+      "stage": "won",
+      "value": 65020,
+      "kw": 250,
+      "owner": "priya",
+      "created": 1788880515113,
+      "close": 1794816000000,
+      "team": [
+        "priya",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d99",
+      "name": "EV charging hub",
+      "account": "a6",
+      "contact": "c6",
+      "product": "ev",
+      "stage": "won",
+      "value": 19520,
+      "kw": 0,
+      "owner": "jonas",
+      "created": 1788530398026,
+      "close": 1793779200000,
+      "team": [
+        "jonas",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d100",
+      "name": "Fleet charging bays",
+      "account": "a2",
+      "contact": "c2",
+      "product": "ev",
+      "stage": "lost",
+      "value": 24860,
+      "kw": 0,
+      "owner": "theo",
+      "created": 1789725045124,
+      "close": 1795161600000,
+      "team": [
+        "theo",
+        "jonas"
+      ],
+      "starred": false
+    },
+    {
+      "id": "d101",
+      "name": "Staff car park canopy",
+      "account": "a10",
+      "contact": "c10",
+      "product": "carport",
+      "stage": "won",
+      "value": 32330,
+      "kw": 124,
+      "owner": "kwame",
+      "created": 1791613342124,
+      "close": 1796198400000,
+      "team": [
+        "kwame",
+        "jonas"
+      ],
+      "starred": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Quarterly review with Valeria",
+      "kind": "meeting",
+      "t": 1796353200000,
+      "mins": 45,
+      "contact": "c1",
+      "deal": "d1",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false,
+      "where": "Video call"
+    },
+    {
+      "id": "t2",
+      "title": "Plant 2 roof walk",
+      "kind": "visit",
+      "t": 1796956200000,
+      "mins": 120,
+      "contact": "c1",
+      "deal": "d1",
+      "owner": "maya",
+      "team": [
+        "maya",
+        "jonas",
+        "tomas"
+      ],
+      "done": false,
+      "where": "Brightwater Plant 2, Sacramento"
+    },
+    {
+      "id": "t3",
+      "title": "Battery sizing call",
+      "kind": "call",
+      "t": 1797058800000,
+      "mins": 30,
+      "contact": "c1",
+      "deal": "d2",
+      "owner": "jonas",
+      "team": [
+        "jonas"
+      ],
+      "done": false
+    },
+    {
+      "id": "t4",
+      "title": "Send revised battery proposal",
+      "kind": "email",
+      "t": 1797393600000,
+      "mins": 15,
+      "contact": "c1",
+      "deal": "d2",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false
+    },
+    {
+      "id": "t5",
+      "title": "Carport handover photos",
+      "kind": "todo",
+      "t": 1796115600000,
+      "mins": 15,
+      "contact": "c1",
+      "deal": "d3",
+      "owner": "tomas",
+      "team": [
+        "tomas"
+      ],
+      "done": true
+    },
+    {
+      "id": "t6",
+      "title": "EV hub survey debrief",
+      "kind": "meeting",
+      "t": 1796191200000,
+      "mins": 30,
+      "contact": "c17",
+      "deal": "d4",
+      "owner": "priya",
+      "team": [
+        "priya",
+        "maya"
+      ],
+      "done": true
+    },
+    {
+      "id": "t7",
+      "title": "Interconnect quote chase",
+      "kind": "call",
+      "t": 1796286600000,
+      "mins": 15,
+      "contact": "c1",
+      "deal": "d1",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false
+    },
+    {
+      "id": "t8",
+      "title": "Budget check-in",
+      "kind": "call",
+      "t": 1797562800000,
+      "mins": 30,
+      "contact": "c1",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false
+    },
+    {
+      "id": "t9",
+      "title": "Discovery call",
+      "kind": "call",
+      "t": 1797127200000,
+      "mins": 20,
+      "contact": "c2",
+      "deal": "d8",
+      "owner": "theo",
+      "team": [
+        "theo"
+      ],
+      "done": false
+    },
+    {
+      "id": "t10",
+      "title": "Site survey",
+      "kind": "visit",
+      "t": 1797478200000,
+      "mins": 90,
+      "contact": "c3",
+      "deal": "d9",
+      "owner": "priya",
+      "team": [
+        "priya",
+        "tomas"
+      ],
+      "done": false,
+      "where": "Portland"
+    },
+    {
+      "id": "t11",
+      "title": "Proposal walkthrough",
+      "kind": "meeting",
+      "t": 1796794200000,
+      "mins": 45,
+      "contact": "c3",
+      "deal": "d10",
+      "owner": "priya",
+      "team": [
+        "priya"
+      ],
+      "done": false,
+      "where": "Video call"
+    },
+    {
+      "id": "t12",
+      "title": "Send case study",
+      "kind": "email",
+      "t": 1796275800000,
+      "mins": 15,
+      "contact": "c4",
+      "deal": "d11",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false
+    },
+    {
+      "id": "t13",
+      "title": "Contract redlines",
+      "kind": "meeting",
+      "t": 1796970600000,
+      "mins": 45,
+      "contact": "c4",
+      "deal": "d12",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false,
+      "where": "Video call"
+    },
+    {
+      "id": "t14",
+      "title": "Check-in call",
+      "kind": "call",
+      "t": 1796265000000,
+      "mins": 20,
+      "contact": "c4",
+      "deal": "d13",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false
+    },
+    {
+      "id": "t15",
+      "title": "Update CRM notes",
+      "kind": "todo",
+      "t": 1796094000000,
+      "mins": 15,
+      "contact": "c5",
+      "deal": "d14",
+      "owner": "kwame",
+      "team": [
+        "kwame"
+      ],
+      "done": true
+    },
+    {
+      "id": "t16",
+      "title": "Roof access booking",
+      "kind": "todo",
+      "t": 1796958000000,
+      "mins": 15,
+      "contact": "c6",
+      "deal": "d15",
+      "owner": "jonas",
+      "team": [
+        "jonas"
+      ],
+      "done": false
+    },
+    {
+      "id": "t17",
+      "title": "Discovery call",
+      "kind": "call",
+      "t": 1797732000000,
+      "mins": 20,
+      "contact": "c6",
+      "deal": "d16",
+      "owner": "jonas",
+      "team": [
+        "jonas"
+      ],
+      "done": false
+    },
+    {
+      "id": "t18",
+      "title": "Site survey",
+      "kind": "visit",
+      "t": 1796695200000,
+      "mins": 90,
+      "contact": "c7",
+      "deal": "d17",
+      "owner": "priya",
+      "team": [
+        "priya",
+        "tomas"
+      ],
+      "done": false,
+      "where": "Stockton"
+    },
+    {
+      "id": "t19",
+      "title": "Proposal walkthrough",
+      "kind": "meeting",
+      "t": 1797384600000,
+      "mins": 45,
+      "contact": "c7",
+      "deal": "d18",
+      "owner": "priya",
+      "team": [
+        "priya"
+      ],
+      "done": false,
+      "where": "Video call"
+    },
+    {
+      "id": "t20",
+      "title": "Send case study",
+      "kind": "email",
+      "t": 1796612400000,
+      "mins": 15,
+      "contact": "c7",
+      "deal": "d19",
+      "owner": "priya",
+      "team": [
+        "priya"
+      ],
+      "done": false
+    },
+    {
+      "id": "t21",
+      "title": "Contract redlines",
+      "kind": "meeting",
+      "t": 1797732000000,
+      "mins": 45,
+      "contact": "c8",
+      "deal": "d20",
+      "owner": "theo",
+      "team": [
+        "theo"
+      ],
+      "done": false,
+      "where": "Video call"
+    },
+    {
+      "id": "t22",
+      "title": "Check-in call",
+      "kind": "call",
+      "t": 1796878800000,
+      "mins": 20,
+      "contact": "c9",
+      "deal": "d21",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false
+    },
+    {
+      "id": "t23",
+      "title": "Update CRM notes",
+      "kind": "todo",
+      "t": 1796367600000,
+      "mins": 15,
+      "contact": "c9",
+      "deal": "d22",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false
+    },
+    {
+      "id": "t24",
+      "title": "Roof access booking",
+      "kind": "todo",
+      "t": 1796970600000,
+      "mins": 15,
+      "contact": "c10",
+      "deal": "d23",
+      "owner": "kwame",
+      "team": [
+        "kwame"
+      ],
+      "done": false
+    },
+    {
+      "id": "t25",
+      "title": "Discovery call",
+      "kind": "call",
+      "t": 1796877000000,
+      "mins": 20,
+      "contact": "c10",
+      "deal": "d24",
+      "owner": "kwame",
+      "team": [
+        "kwame"
+      ],
+      "done": false
+    },
+    {
+      "id": "t26",
+      "title": "Site survey",
+      "kind": "visit",
+      "t": 1797924600000,
+      "mins": 90,
+      "contact": "c10",
+      "deal": "d25",
+      "owner": "kwame",
+      "team": [
+        "kwame",
+        "tomas"
+      ],
+      "done": false,
+      "where": "Modesto"
+    },
+    {
+      "id": "t27",
+      "title": "Proposal walkthrough",
+      "kind": "meeting",
+      "t": 1796360400000,
+      "mins": 45,
+      "contact": "c11",
+      "deal": "d26",
+      "owner": "jonas",
+      "team": [
+        "jonas"
+      ],
+      "done": false,
+      "where": "Video call"
+    },
+    {
+      "id": "t28",
+      "title": "Send case study",
+      "kind": "email",
+      "t": 1796027400000,
+      "mins": 15,
+      "contact": "c12",
+      "deal": "d27",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": true
+    },
+    {
+      "id": "t29",
+      "title": "Contract redlines",
+      "kind": "meeting",
+      "t": 1797814800000,
+      "mins": 45,
+      "contact": "c12",
+      "deal": "d28",
+      "owner": "maya",
+      "team": [
+        "maya"
+      ],
+      "done": false,
+      "where": "Video call"
+    },
+    {
+      "id": "t30",
+      "title": "Check-in call",
+      "kind": "call",
+      "t": 1795843800000,
+      "mins": 20,
+      "contact": "c13",
+      "deal": "d29",
+      "owner": "theo",
+      "team": [
+        "theo"
+      ],
+      "done": true
+    },
+    {
+      "id": "t31",
+      "title": "Update CRM notes",
+      "kind": "todo",
+      "t": 1796884200000,
+      "mins": 15,
+      "contact": "c13",
+      "deal": "d30",
+      "owner": "theo",
+      "team": [
+        "theo"
+      ],
+      "done": false
+    },
+    {
+      "id": "t32",
+      "title": "Roof access booking",
+      "kind": "todo",
+      "t": 1796018400000,
+      "mins": 15,
+      "contact": "c13",
+      "deal": "d31",
+      "owner": "theo",
+      "team": [
+        "theo"
+      ],
+      "done": true
+    },
+    {
+      "id": "t33",
+      "title": "Discovery call",
+      "kind": "call",
+      "t": 1797921000000,
+      "mins": 20,
+      "contact": "c14",
+      "deal": "d32",
+      "owner": "priya",
+      "team": [
+        "priya"
+      ],
+      "done": false
+    },
+    {
+      "id": "t34",
+      "title": "Site survey",
+      "kind": "visit",
+      "t": 1797672600000,
+      "mins": 90,
+      "contact": "c15",
+      "deal": "d33",
+      "owner": "kwame",
+      "team": [
+        "kwame",
+        "tomas"
+      ],
+      "done": false,
+      "where": "Salinas"
+    }
+  ],
+  "log": [
+    {
+      "kind": "email",
+      "title": "Valeria Ortega replied",
+      "body": "Plant 2 — interconnect timing",
+      "t": 1796262060000,
+      "who": "maya",
+      "contact": "c1",
+      "deal": "d1",
+      "id": "l1"
+    },
+    {
+      "kind": "contact",
+      "title": "New lead: Aiko Tanaka",
+      "body": "Website form · Tanaka Precision",
+      "t": 1796233440000,
+      "who": "jonas",
+      "contact": "c16",
+      "id": "l8"
+    },
+    {
+      "kind": "call",
+      "title": "Call with Valeria Ortega",
+      "body": "Valeria wants a phased Plant 2 option before the January board.",
+      "t": 1796222722624,
+      "who": "maya",
+      "contact": "c1",
+      "id": "l2"
+    },
+    {
+      "kind": "deal",
+      "title": "Battery retrofit moved to Proposal",
+      "body": "$213,000 · Brightwater Foods",
+      "t": 1796199000000,
+      "who": "maya",
+      "contact": "c1",
+      "deal": "d2",
+      "id": "l3"
+    },
+    {
+      "kind": "task",
+      "title": "EV hub survey debrief done",
+      "t": 1796193600000,
+      "who": "priya",
+      "contact": "c17",
+      "deal": "d4",
+      "id": "l4"
+    },
+    {
+      "kind": "invoice",
+      "title": "Invoice NL-2310 paid",
+      "body": "Casa Verde Hotels",
+      "t": 1796180640000,
+      "who": "maya",
+      "id": "l5"
+    },
+    {
+      "kind": "contact",
+      "title": "New lead: Omar Haddad",
+      "body": "Outbound call · Crescent Mall",
+      "t": 1796147040000,
+      "who": "theo",
+      "contact": "c13",
+      "id": "l9"
+    },
+    {
+      "kind": "project",
+      "title": "Permits granted · Harborline warehouse 2",
+      "t": 1796115600000,
+      "who": "tomas",
+      "id": "l6"
+    },
+    {
+      "kind": "contact",
+      "title": "New lead: Marco Bellini",
+      "body": "Website form · Bellini Furniture Works",
+      "t": 1796060640000,
+      "who": "maya",
+      "contact": "c12",
+      "id": "l10"
+    },
+    {
+      "kind": "deal",
+      "title": "Warehouse roof array moved to New lead",
+      "body": "$50,500 · Harborline Logistics",
+      "t": 1796008800000,
+      "who": "theo",
+      "contact": "c2",
+      "deal": "d8",
+      "id": "l13"
+    },
+    {
+      "kind": "campaign",
+      "title": "Battery webinar: 22 replies",
+      "t": 1796004000000,
+      "who": "priya",
+      "id": "l7"
+    },
+    {
+      "kind": "note",
+      "title": "Note on Brightwater Foods",
+      "body": "Board signs off capex in January — keep Plant 3 warm.",
+      "t": 1795947600000,
+      "who": "maya",
+      "contact": "c1",
+      "id": "l11"
+    },
+    {
+      "kind": "deal",
+      "title": "EV charging hub moved to Qualified",
+      "body": "$35,900 · Maple & Rye Bakeries",
+      "t": 1795896480000,
+      "who": "priya",
+      "contact": "c3",
+      "deal": "d9",
+      "id": "l14"
+    },
+    {
+      "kind": "deal",
+      "title": "Energy audit moved to Proposal",
+      "body": "$18,680 · Maple & Rye Bakeries",
+      "t": 1795784160000,
+      "who": "priya",
+      "contact": "c3",
+      "deal": "d10",
+      "id": "l15"
+    },
+    {
+      "kind": "deal",
+      "title": "Rooftop array moved to Site survey",
+      "body": "$103,640 · Kiyomi Cold Storage",
+      "t": 1795671840000,
+      "who": "maya",
+      "contact": "c4",
+      "deal": "d11",
+      "id": "l16"
+    },
+    {
+      "kind": "deal",
+      "title": "Carport canopy moved to Negotiation",
+      "body": "$148,380 · Kiyomi Cold Storage",
+      "t": 1795559520000,
+      "who": "maya",
+      "contact": "c4",
+      "deal": "d12",
+      "id": "l17"
+    },
+    {
+      "kind": "deal",
+      "title": "O&M contract moved to Qualified",
+      "body": "$46,320 · Kiyomi Cold Storage",
+      "t": 1795447200000,
+      "who": "maya",
+      "contact": "c4",
+      "deal": "d13",
+      "id": "l18"
+    },
+    {
+      "kind": "deal",
+      "title": "Fleet charging bays moved to Proposal",
+      "body": "$7,690 · Corwin Health",
+      "t": 1795334880000,
+      "who": "kwame",
+      "contact": "c5",
+      "deal": "d14",
+      "id": "l19"
+    },
+    {
+      "kind": "deal",
+      "title": "Main site rooftop moved to Negotiation",
+      "body": "$69,340 · Linden Court Offices",
+      "t": 1795222560000,
+      "who": "jonas",
+      "contact": "c6",
+      "deal": "d15",
+      "id": "l20"
+    },
+    {
+      "kind": "deal",
+      "title": "Carport canopy moved to Qualified",
+      "body": "$214,210 · Linden Court Offices",
+      "t": 1795110240000,
+      "who": "jonas",
+      "contact": "c6",
+      "deal": "d16",
+      "id": "l21"
+    },
+    {
+      "kind": "deal",
+      "title": "Fleet charging bays moved to New lead",
+      "body": "$24,320 · Riverbend Schools",
+      "t": 1794997920000,
+      "who": "priya",
+      "contact": "c7",
+      "deal": "d17",
+      "id": "l22"
+    },
+    {
+      "kind": "deal",
+      "title": "Carport canopy pilot won",
+      "body": "$21,000 · Brightwater Foods",
+      "t": 1794470400000,
+      "who": "maya",
+      "contact": "c1",
+      "deal": "d3",
+      "id": "l12"
+    }
+  ],
+  "threads": [
+    {
+      "id": "m1",
+      "contact": "c1",
+      "subject": "Plant 2 — interconnect timing",
+      "folder": "inbox",
+      "unread": true,
+      "starred": true,
+      "label": "deal",
+      "msgs": [
+        {
+          "from": "me",
+          "t": 1796091120000,
+          "body": "Hi Valeria — the utility has our interconnect application. They quote 6–8 weeks; I will chase them on Thursday and send you the dates."
+        },
+        {
+          "from": "them",
+          "t": 1796262060000,
+          "body": "Thanks Maya. If the dates slip past February our board would rather phase the array. Can Jonas price a 220 kW first phase so we have both options on the table for the review?"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "contact": "c2",
+      "subject": "Harborline — warehouse 4 roof report",
+      "folder": "inbox",
+      "unread": true,
+      "starred": false,
+      "label": "deal",
+      "msgs": [
+        {
+          "from": "them",
+          "t": 1796259300000,
+          "body": "Morning. Our structural engineer signed off warehouse 4. Report attached. Next step on your side?"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "contact": "c11",
+      "subject": "Casa Verde — invoice NL-2291",
+      "folder": "inbox",
+      "unread": false,
+      "starred": false,
+      "label": "billing",
+      "msgs": [
+        {
+          "from": "them",
+          "t": 1796203200000,
+          "body": "Hello, finance asked for a copy of invoice NL-2291 with our PO number on it: CV-7781. Could you resend?"
+        },
+        {
+          "from": "me",
+          "t": 1796205720000,
+          "body": "Of course — reissued with PO CV-7781, it is in your inbox now."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "contact": "c5",
+      "subject": "Corwin Health — sustainability report data",
+      "folder": "inbox",
+      "unread": true,
+      "starred": false,
+      "label": "support",
+      "msgs": [
+        {
+          "from": "them",
+          "t": 1796184300000,
+          "body": "Could you export the generation figures for our three live clinics, January to November? We publish our ESG report on the 15th."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "contact": "c15",
+      "subject": "Costa Fresh — second store",
+      "folder": "inbox",
+      "unread": false,
+      "starred": true,
+      "label": "deal",
+      "msgs": [
+        {
+          "from": "them",
+          "t": 1795851000000,
+          "body": "The Salinas install has been great. We would like the same for the Watsonville store next spring."
+        },
+        {
+          "from": "me",
+          "t": 1795852920000,
+          "body": "Wonderful news, Rafael. I will book Jonas for a survey in the first week of December."
+        },
+        {
+          "from": "them",
+          "t": 1796094600000,
+          "body": "Perfect, any morning works."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "contact": "c9",
+      "subject": "Alder Brewing — monitoring login",
+      "folder": "inbox",
+      "unread": false,
+      "starred": false,
+      "label": "support",
+      "msgs": [
+        {
+          "from": "them",
+          "t": 1796004000000,
+          "body": "The monitoring portal asks for a new password every time. Is that us?"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "contact": "c14",
+      "subject": "Peak Fitness — financing options",
+      "folder": "inbox",
+      "unread": false,
+      "starred": false,
+      "label": "deal",
+      "msgs": [
+        {
+          "from": "them",
+          "t": 1795675500000,
+          "body": "Do you offer a power purchase agreement, or is it capex only? Our board prefers opex."
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "contact": "c7",
+      "subject": "Riverbend — summer install window",
+      "folder": "sent",
+      "unread": false,
+      "starred": false,
+      "label": "deal",
+      "msgs": [
+        {
+          "from": "me",
+          "t": 1795576500000,
+          "body": "Grace — to keep the work out of term time we would install the two high schools between 22 June and 14 August. Shall I hold the crew?"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "contact": "c8",
+      "subject": "Sora — NDA signed",
+      "folder": "archive",
+      "unread": false,
+      "starred": false,
+      "msgs": [
+        {
+          "from": "them",
+          "t": 1794450600000,
+          "body": "Signed NDA attached. Speak next week."
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "contact": "c4",
+      "subject": "Kiyomi — trade show follow-up",
+      "folder": "inbox",
+      "unread": false,
+      "starred": false,
+      "label": "deal",
+      "msgs": [
+        {
+          "from": "me",
+          "t": 1795147200000,
+          "body": "Great to meet at RE+ — here is the cold-storage case study I mentioned."
+        },
+        {
+          "from": "them",
+          "t": 1795511100000,
+          "body": "Read it. The compressor load profile is close to ours. Can you come to Fresno?"
+        }
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "id": "k1",
+      "contact": "c1",
+      "t": 1796222722624,
+      "secs": 1590,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Valeria wants a phased Plant 2 option before the January board.",
+      "who": "maya"
+    },
+    {
+      "id": "k2",
+      "contact": "c6",
+      "t": 1796161944415,
+      "secs": 823,
+      "dir": "in",
+      "outcome": "connected",
+      "note": "Asked for references in food processing.",
+      "who": "jonas"
+    },
+    {
+      "id": "k3",
+      "contact": "c11",
+      "t": 1796053791109,
+      "secs": 40,
+      "dir": "out",
+      "outcome": "voicemail",
+      "note": "Left a voicemail about the survey date.",
+      "who": "jonas"
+    },
+    {
+      "id": "k4",
+      "contact": "c16",
+      "t": 1795972488327,
+      "secs": 0,
+      "dir": "out",
+      "outcome": "missed",
+      "note": "No answer.",
+      "who": "jonas"
+    },
+    {
+      "id": "k5",
+      "contact": "c3",
+      "t": 1795904031971,
+      "secs": 1580,
+      "dir": "in",
+      "outcome": "connected",
+      "note": "Budget approved for Q1, contract next.",
+      "who": "maya"
+    },
+    {
+      "id": "k6",
+      "contact": "c8",
+      "t": 1795834965807,
+      "secs": 893,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Sent over two references.",
+      "who": "theo"
+    },
+    {
+      "id": "k7",
+      "contact": "c13",
+      "t": 1795752799193,
+      "secs": 135,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Talked financing: PPA versus purchase.",
+      "who": "theo"
+    },
+    {
+      "id": "k8",
+      "contact": "c18",
+      "t": 1795689272971,
+      "secs": 40,
+      "dir": "in",
+      "outcome": "voicemail",
+      "note": "Agreed to a site visit next week.",
+      "who": "kwame"
+    },
+    {
+      "id": "k9",
+      "contact": "c5",
+      "t": 1795619098309,
+      "secs": 662,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Walked through the proposal, wants a phased option.",
+      "who": "maya"
+    },
+    {
+      "id": "k10",
+      "contact": "c10",
+      "t": 1795538266759,
+      "secs": 795,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Asked for references in food processing.",
+      "who": "kwame"
+    },
+    {
+      "id": "k11",
+      "contact": "c15",
+      "t": 1795468880565,
+      "secs": 0,
+      "dir": "in",
+      "outcome": "missed",
+      "note": "No answer.",
+      "who": "kwame"
+    },
+    {
+      "id": "k12",
+      "contact": "c2",
+      "t": 1795354117424,
+      "secs": 1125,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Confirmed the roof access window.",
+      "who": "theo"
+    },
+    {
+      "id": "k13",
+      "contact": "c7",
+      "t": 1795307056818,
+      "secs": 40,
+      "dir": "out",
+      "outcome": "voicemail",
+      "note": "Budget approved for Q1, contract next.",
+      "who": "maya"
+    },
+    {
+      "id": "k14",
+      "contact": "c12",
+      "t": 1795233459212,
+      "secs": 539,
+      "dir": "in",
+      "outcome": "connected",
+      "note": "Sent over two references.",
+      "who": "maya"
+    },
+    {
+      "id": "k15",
+      "contact": "c17",
+      "t": 1795127135211,
+      "secs": 1217,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Talked financing: PPA versus purchase.",
+      "who": "maya"
+    },
+    {
+      "id": "k16",
+      "contact": "c4",
+      "t": 1795045892211,
+      "secs": 1598,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Agreed to a site visit next week.",
+      "who": "maya"
+    },
+    {
+      "id": "k17",
+      "contact": "c9",
+      "t": 1794963359704,
+      "secs": 1483,
+      "dir": "in",
+      "outcome": "connected",
+      "note": "Walked through the proposal, wants a phased option.",
+      "who": "maya"
+    },
+    {
+      "id": "k18",
+      "contact": "c14",
+      "t": 1794879327982,
+      "secs": 0,
+      "dir": "out",
+      "outcome": "missed",
+      "note": "No answer.",
+      "who": "priya"
+    },
+    {
+      "id": "k19",
+      "contact": "c1",
+      "t": 1794800901567,
+      "secs": 1315,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Left a voicemail about the survey date.",
+      "who": "maya"
+    },
+    {
+      "id": "k20",
+      "contact": "c6",
+      "t": 1794734602587,
+      "secs": 329,
+      "dir": "in",
+      "outcome": "connected",
+      "note": "Confirmed the roof access window.",
+      "who": "jonas"
+    },
+    {
+      "id": "k21",
+      "contact": "c11",
+      "t": 1794646751779,
+      "secs": 1346,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Budget approved for Q1, contract next.",
+      "who": "maya"
+    },
+    {
+      "id": "k22",
+      "contact": "c16",
+      "t": 1794577408749,
+      "secs": 445,
+      "dir": "out",
+      "outcome": "connected",
+      "note": "Sent over two references.",
+      "who": "jonas"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "p1",
+      "name": "Q4 tax-credit deadline",
+      "subject": "The 30% credit for 2026 installs closes on 31 December",
+      "segment": "Prospects · California",
+      "status": "sent",
+      "t": 1793757600000,
+      "sent": 1840,
+      "opens": 812,
+      "clicks": 203,
+      "replies": 41
+    },
+    {
+      "id": "p2",
+      "name": "Battery storage webinar",
+      "subject": "Cut your demand charges: a 30-minute webinar",
+      "segment": "Customers · no battery",
+      "status": "sent",
+      "t": 1794970800000,
+      "sent": 624,
+      "opens": 351,
+      "clicks": 117,
+      "replies": 22
+    },
+    {
+      "id": "p3",
+      "name": "Cold-storage case study",
+      "subject": "How Kiyomi cut compressor costs by 38%",
+      "segment": "Industry · cold storage + food",
+      "status": "sent",
+      "t": 1792634400000,
+      "sent": 412,
+      "opens": 198,
+      "clicks": 61,
+      "replies": 9
+    },
+    {
+      "id": "p4",
+      "name": "EV charging for fleets",
+      "subject": "Charge your fleet on your own roof",
+      "segment": "Customers · fleets",
+      "status": "scheduled",
+      "t": 1796695200000,
+      "sent": 0,
+      "opens": 0,
+      "clicks": 0,
+      "replies": 0
+    },
+    {
+      "id": "p5",
+      "name": "Year-end service check",
+      "subject": "Book your free year-end inspection",
+      "segment": "Customers · all",
+      "status": "draft",
+      "t": 1796187600000,
+      "sent": 0,
+      "opens": 0,
+      "clicks": 0,
+      "replies": 0
+    }
+  ],
+  "invoices": [
+    {
+      "id": "i1",
+      "num": "NL-2310",
+      "account": "a10",
+      "deal": "d101",
+      "amount": 32330,
+      "issued": 1796263200000,
+      "due": 1798855200000,
+      "status": "paid",
+      "paidAt": 1796181600000
+    },
+    {
+      "id": "i2",
+      "num": "NL-2307",
+      "account": "a14",
+      "deal": "d95",
+      "amount": 21470,
+      "issued": 1795334400000,
+      "due": 1797926400000,
+      "status": "open"
+    },
+    {
+      "id": "i3",
+      "num": "NL-2304",
+      "account": "a1",
+      "deal": "d96",
+      "amount": 4330,
+      "issued": 1795248000000,
+      "due": 1797840000000,
+      "status": "open"
+    },
+    {
+      "id": "i4",
+      "num": "NL-2301",
+      "account": "a12",
+      "deal": "d97",
+      "amount": 4070,
+      "issued": 1795248000000,
+      "due": 1797840000000,
+      "status": "paid",
+      "paidAt": 1796181600000
+    },
+    {
+      "id": "i5",
+      "num": "NL-2298",
+      "account": "a3",
+      "deal": "d98",
+      "amount": 65020,
+      "issued": 1794988800000,
+      "due": 1797580800000,
+      "status": "open"
+    },
+    {
+      "id": "i6",
+      "num": "NL-2295",
+      "account": "a1",
+      "deal": "d3",
+      "amount": 21000,
+      "issued": 1794643200000,
+      "due": 1797235200000,
+      "status": "open"
+    },
+    {
+      "id": "i7",
+      "num": "NL-2292",
+      "account": "a6",
+      "deal": "d99",
+      "amount": 19520,
+      "issued": 1793952000000,
+      "due": 1796544000000,
+      "status": "paid",
+      "paidAt": 1794988800000
+    },
+    {
+      "id": "i8",
+      "num": "NL-2289",
+      "account": "a1",
+      "deal": "d5",
+      "amount": 3140,
+      "issued": 1793779200000,
+      "due": 1796371200000,
+      "status": "open"
+    },
+    {
+      "id": "i9",
+      "num": "NL-2286",
+      "account": "a9",
+      "deal": "d93",
+      "amount": 163430,
+      "issued": 1793001600000,
+      "due": 1795593600000,
+      "status": "paid",
+      "paidAt": 1794729600000
+    },
+    {
+      "id": "i10",
+      "num": "NL-2283",
+      "account": "a1",
+      "deal": "d89",
+      "amount": 128320,
+      "issued": 1791878400000,
+      "due": 1794470400000,
+      "status": "paid",
+      "paidAt": 1793952000000
+    },
+    {
+      "id": "i11",
+      "num": "NL-2280",
+      "account": "a11",
+      "deal": "d90",
+      "amount": 112630,
+      "issued": 1791532800000,
+      "due": 1794124800000,
+      "status": "overdue"
+    },
+    {
+      "id": "i12",
+      "num": "NL-2277",
+      "account": "a9",
+      "deal": "d91",
+      "amount": 133250,
+      "issued": 1791187200000,
+      "due": 1793779200000,
+      "status": "paid",
+      "paidAt": 1792224000000
+    },
+    {
+      "id": "i13",
+      "num": "NL-2274",
+      "account": "a8",
+      "deal": "d94",
+      "amount": 27220,
+      "issued": 1791100800000,
+      "due": 1793692800000,
+      "status": "paid",
+      "paidAt": 1792483200000
+    },
+    {
+      "id": "i14",
+      "num": "NL-2271",
+      "account": "a4",
+      "deal": "d87",
+      "amount": 6670,
+      "issued": 1789804800000,
+      "due": 1792396800000,
+      "status": "paid",
+      "paidAt": 1791532800000
+    },
+    {
+      "id": "i15",
+      "num": "NL-2268",
+      "account": "a8",
+      "deal": "d85",
+      "amount": 16280,
+      "issued": 1789718400000,
+      "due": 1792310400000,
+      "status": "paid",
+      "paidAt": 1791792000000
+    },
+    {
+      "id": "i16",
+      "num": "NL-2265",
+      "account": "a5",
+      "deal": "d88",
+      "amount": 66820,
+      "issued": 1789459200000,
+      "due": 1792051200000,
+      "status": "paid",
+      "paidAt": 1790150400000
+    },
+    {
+      "id": "i17",
+      "num": "NL-2262",
+      "account": "a8",
+      "deal": "d82",
+      "amount": 70830,
+      "issued": 1789286400000,
+      "due": 1791878400000,
+      "status": "overdue"
+    },
+    {
+      "id": "i18",
+      "num": "NL-2259",
+      "account": "a4",
+      "deal": "d84",
+      "amount": 172530,
+      "issued": 1789027200000,
+      "due": 1791619200000,
+      "status": "paid",
+      "paidAt": 1790409600000
+    }
+  ],
+  "projects": [
+    {
+      "id": "j1",
+      "deal": "d101",
+      "account": "a10",
+      "name": "Marshall Auto Group · carport canopy",
+      "step": 1,
+      "start": 1796803200000,
+      "end": 1800259200000,
+      "kw": 124,
+      "lead": "tomas",
+      "checks": [
+        {
+          "id": "0-0",
+          "label": "Single-line diagram",
+          "done": true
+        },
+        {
+          "id": "0-1",
+          "label": "Structural sign-off",
+          "done": true
+        },
+        {
+          "id": "0-2",
+          "label": "Panel layout approved",
+          "done": true
+        },
+        {
+          "id": "1-0",
+          "label": "Building permit filed",
+          "done": true
+        },
+        {
+          "id": "1-1",
+          "label": "Utility application",
+          "done": false
+        },
+        {
+          "id": "1-2",
+          "label": "Permit granted",
+          "done": false
+        },
+        {
+          "id": "2-0",
+          "label": "Racking installed",
+          "done": false
+        },
+        {
+          "id": "2-1",
+          "label": "Panels mounted",
+          "done": false
+        },
+        {
+          "id": "2-2",
+          "label": "Inverters wired",
+          "done": false
+        },
+        {
+          "id": "3-0",
+          "label": "City inspection",
+          "done": false
+        },
+        {
+          "id": "3-1",
+          "label": "Utility witness test",
+          "done": false
+        },
+        {
+          "id": "4-0",
+          "label": "Monitoring online",
+          "done": false
+        },
+        {
+          "id": "4-1",
+          "label": "Customer handover",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "j2",
+      "deal": "d98",
+      "account": "a3",
+      "name": "Maple & Rye Bakeries · carport canopy",
+      "step": 2,
+      "start": 1795420800000,
+      "end": 1800432000000,
+      "kw": 250,
+      "lead": "tomas",
+      "checks": [
+        {
+          "id": "0-0",
+          "label": "Single-line diagram",
+          "done": true
+        },
+        {
+          "id": "0-1",
+          "label": "Structural sign-off",
+          "done": true
+        },
+        {
+          "id": "0-2",
+          "label": "Panel layout approved",
+          "done": true
+        },
+        {
+          "id": "1-0",
+          "label": "Building permit filed",
+          "done": true
+        },
+        {
+          "id": "1-1",
+          "label": "Utility application",
+          "done": true
+        },
+        {
+          "id": "1-2",
+          "label": "Permit granted",
+          "done": true
+        },
+        {
+          "id": "2-0",
+          "label": "Racking installed",
+          "done": true
+        },
+        {
+          "id": "2-1",
+          "label": "Panels mounted",
+          "done": false
+        },
+        {
+          "id": "2-2",
+          "label": "Inverters wired",
+          "done": false
+        },
+        {
+          "id": "3-0",
+          "label": "City inspection",
+          "done": false
+        },
+        {
+          "id": "3-1",
+          "label": "Utility witness test",
+          "done": false
+        },
+        {
+          "id": "4-0",
+          "label": "Monitoring online",
+          "done": false
+        },
+        {
+          "id": "4-1",
+          "label": "Customer handover",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "j3",
+      "deal": "d3",
+      "account": "a1",
+      "name": "Brightwater Foods · carport canopy",
+      "step": 3,
+      "start": 1795075200000,
+      "end": 1801641600000,
+      "kw": 64,
+      "lead": "tomas",
+      "checks": [
+        {
+          "id": "0-0",
+          "label": "Single-line diagram",
+          "done": true
+        },
+        {
+          "id": "0-1",
+          "label": "Structural sign-off",
+          "done": true
+        },
+        {
+          "id": "0-2",
+          "label": "Panel layout approved",
+          "done": true
+        },
+        {
+          "id": "1-0",
+          "label": "Building permit filed",
+          "done": true
+        },
+        {
+          "id": "1-1",
+          "label": "Utility application",
+          "done": true
+        },
+        {
+          "id": "1-2",
+          "label": "Permit granted",
+          "done": true
+        },
+        {
+          "id": "2-0",
+          "label": "Racking installed",
+          "done": true
+        },
+        {
+          "id": "2-1",
+          "label": "Panels mounted",
+          "done": true
+        },
+        {
+          "id": "2-2",
+          "label": "Inverters wired",
+          "done": true
+        },
+        {
+          "id": "3-0",
+          "label": "City inspection",
+          "done": true
+        },
+        {
+          "id": "3-1",
+          "label": "Utility witness test",
+          "done": false
+        },
+        {
+          "id": "4-0",
+          "label": "Monitoring online",
+          "done": false
+        },
+        {
+          "id": "4-1",
+          "label": "Customer handover",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "j4",
+      "deal": "d93",
+      "account": "a9",
+      "name": "Alder Brewing Co. · carport canopy",
+      "step": 0,
+      "start": 1793433600000,
+      "end": 1796889600000,
+      "kw": 629,
+      "lead": "tomas",
+      "checks": [
+        {
+          "id": "0-0",
+          "label": "Single-line diagram",
+          "done": true
+        },
+        {
+          "id": "0-1",
+          "label": "Structural sign-off",
+          "done": false
+        },
+        {
+          "id": "0-2",
+          "label": "Panel layout approved",
+          "done": false
+        },
+        {
+          "id": "1-0",
+          "label": "Building permit filed",
+          "done": false
+        },
+        {
+          "id": "1-1",
+          "label": "Utility application",
+          "done": false
+        },
+        {
+          "id": "1-2",
+          "label": "Permit granted",
+          "done": false
+        },
+        {
+          "id": "2-0",
+          "label": "Racking installed",
+          "done": false
+        },
+        {
+          "id": "2-1",
+          "label": "Panels mounted",
+          "done": false
+        },
+        {
+          "id": "2-2",
+          "label": "Inverters wired",
+          "done": false
+        },
+        {
+          "id": "3-0",
+          "label": "City inspection",
+          "done": false
+        },
+        {
+          "id": "3-1",
+          "label": "Utility witness test",
+          "done": false
+        },
+        {
+          "id": "4-0",
+          "label": "Monitoring online",
+          "done": false
+        },
+        {
+          "id": "4-1",
+          "label": "Customer handover",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "j5",
+      "deal": "d89",
+      "account": "a1",
+      "name": "Brightwater Foods · carport canopy",
+      "step": 2,
+      "start": 1792310400000,
+      "end": 1797321600000,
+      "kw": 494,
+      "lead": "tomas",
+      "checks": [
+        {
+          "id": "0-0",
+          "label": "Single-line diagram",
+          "done": true
+        },
+        {
+          "id": "0-1",
+          "label": "Structural sign-off",
+          "done": true
+        },
+        {
+          "id": "0-2",
+          "label": "Panel layout approved",
+          "done": true
+        },
+        {
+          "id": "1-0",
+          "label": "Building permit filed",
+          "done": true
+        },
+        {
+          "id": "1-1",
+          "label": "Utility application",
+          "done": true
+        },
+        {
+          "id": "1-2",
+          "label": "Permit granted",
+          "done": true
+        },
+        {
+          "id": "2-0",
+          "label": "Racking installed",
+          "done": true
+        },
+        {
+          "id": "2-1",
+          "label": "Panels mounted",
+          "done": false
+        },
+        {
+          "id": "2-2",
+          "label": "Inverters wired",
+          "done": false
+        },
+        {
+          "id": "3-0",
+          "label": "City inspection",
+          "done": false
+        },
+        {
+          "id": "3-1",
+          "label": "Utility witness test",
+          "done": false
+        },
+        {
+          "id": "4-0",
+          "label": "Monitoring online",
+          "done": false
+        },
+        {
+          "id": "4-1",
+          "label": "Customer handover",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "j6",
+      "deal": "d90",
+      "account": "a11",
+      "name": "Casa Verde Hotels · battery storage",
+      "step": 4,
+      "start": 1791964800000,
+      "end": 1798531200000,
+      "kw": 433,
+      "lead": "tomas",
+      "checks": [
+        {
+          "id": "0-0",
+          "label": "Single-line diagram",
+          "done": true
+        },
+        {
+          "id": "0-1",
+          "label": "Structural sign-off",
+          "done": true
+        },
+        {
+          "id": "0-2",
+          "label": "Panel layout approved",
+          "done": true
+        },
+        {
+          "id": "1-0",
+          "label": "Building permit filed",
+          "done": true
+        },
+        {
+          "id": "1-1",
+          "label": "Utility application",
+          "done": true
+        },
+        {
+          "id": "1-2",
+          "label": "Permit granted",
+          "done": true
+        },
+        {
+          "id": "2-0",
+          "label": "Racking installed",
+          "done": true
+        },
+        {
+          "id": "2-1",
+          "label": "Panels mounted",
+          "done": true
+        },
+        {
+          "id": "2-2",
+          "label": "Inverters wired",
+          "done": true
+        },
+        {
+          "id": "3-0",
+          "label": "City inspection",
+          "done": true
+        },
+        {
+          "id": "3-1",
+          "label": "Utility witness test",
+          "done": true
+        },
+        {
+          "id": "4-0",
+          "label": "Monitoring online",
+          "done": true
+        },
+        {
+          "id": "4-1",
+          "label": "Customer handover",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "j7",
+      "deal": "d91",
+      "account": "a9",
+      "name": "Alder Brewing Co. · rooftop array",
+      "step": 1,
+      "start": 1791619200000,
+      "end": 1795075200000,
+      "kw": 513,
+      "lead": "tomas",
+      "checks": [
+        {
+          "id": "0-0",
+          "label": "Single-line diagram",
+          "done": true
+        },
+        {
+          "id": "0-1",
+          "label": "Structural sign-off",
+          "done": true
+        },
+        {
+          "id": "0-2",
+          "label": "Panel layout approved",
+          "done": true
+        },
+        {
+          "id": "1-0",
+          "label": "Building permit filed",
+          "done": true
+        },
+        {
+          "id": "1-1",
+          "label": "Utility application",
+          "done": false
+        },
+        {
+          "id": "1-2",
+          "label": "Permit granted",
+          "done": false
+        },
+        {
+          "id": "2-0",
+          "label": "Racking installed",
+          "done": false
+        },
+        {
+          "id": "2-1",
+          "label": "Panels mounted",
+          "done": false
+        },
+        {
+          "id": "2-2",
+          "label": "Inverters wired",
+          "done": false
+        },
+        {
+          "id": "3-0",
+          "label": "City inspection",
+          "done": false
+        },
+        {
+          "id": "3-1",
+          "label": "Utility witness test",
+          "done": false
+        },
+        {
+          "id": "4-0",
+          "label": "Monitoring online",
+          "done": false
+        },
+        {
+          "id": "4-1",
+          "label": "Customer handover",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "id": "mail",
+      "name": "Workspace mail",
+      "icon": "mail",
+      "desc": "Two-way email sync and open tracking.",
+      "on": true,
+      "synced": 1796267640000
+    },
+    {
+      "id": "cal",
+      "name": "Calendar",
+      "icon": "calendar",
+      "desc": "Meetings and site visits on your calendar.",
+      "on": true,
+      "synced": 1796267160000
+    },
+    {
+      "id": "chat",
+      "name": "Team chat",
+      "icon": "chat",
+      "desc": "Deal alerts in your sales channel.",
+      "on": true,
+      "synced": 1796264400000
+    },
+    {
+      "id": "phone",
+      "name": "Cloud phone",
+      "icon": "phone",
+      "desc": "Click to call and automatic call logs.",
+      "on": true,
+      "synced": 1796266200000
+    },
+    {
+      "id": "sign",
+      "name": "E-signature",
+      "icon": "pen",
+      "desc": "Send proposals for signature from a deal.",
+      "on": false
+    },
+    {
+      "id": "books",
+      "name": "Accounting",
+      "icon": "receipt",
+      "desc": "Invoices and payments sync to your books.",
+      "on": false
+    },
+    {
+      "id": "maps",
+      "name": "Roof mapping",
+      "icon": "map",
+      "desc": "Satellite roof outlines on every account.",
+      "on": true,
+      "synced": 1796260800000
+    },
+    {
+      "id": "forms",
+      "name": "Website forms",
+      "icon": "globe",
+      "desc": "New form entries become leads.",
+      "on": true,
+      "synced": 1796266680000
+    }
+  ],
+  "dupes": [
+    {
+      "id": "u1",
+      "keep": "c3",
+      "name": "Elliot Shaw",
+      "email": "e.shaw@mapleandrye.com",
+      "why": "Same name, same company"
+    },
+    {
+      "id": "u2",
+      "keep": "c10",
+      "name": "Leo Marshal",
+      "email": "leo@marshallauto.com",
+      "why": "Similar name, same phone"
+    },
+    {
+      "id": "u3",
+      "keep": "c14",
+      "name": "Sana Qureshi",
+      "email": "sana.q@peakfitness.com",
+      "why": "Same name, same company"
+    }
+  ],
+  "imports": [
+    {
+      "id": "x1",
+      "file": "tradeshow-leads-RE+.csv",
+      "rows": 46,
+      "t": 1791950400000
+    },
+    {
+      "id": "x2",
+      "file": "partner-referrals-q3.csv",
+      "rows": 18,
+      "t": 1788336000000
+    }
+  ],
+  "notices": [
+    {
+      "id": "n1",
+      "title": "Valeria Ortega replied",
+      "body": "Asks for a 220 kW first phase for Plant 2.",
+      "t": 1796262060000,
+      "icon": "mail",
+      "tone": "accent",
+      "read": false,
+      "href": "inbox?t=m1"
+    },
+    {
+      "id": "n2",
+      "title": "Quarterly review tomorrow",
+      "body": "Brightwater Foods · 10:00, video call.",
+      "t": 1796256000000,
+      "icon": "calendar",
+      "tone": "info",
+      "read": false,
+      "href": "calendar"
+    },
+    {
+      "id": "n3",
+      "title": "Invoice overdue",
+      "body": "Lucía Navarro · NL-2280",
+      "t": 1796176800000,
+      "icon": "receipt",
+      "tone": "warn",
+      "read": false,
+      "href": "revenue/invoices?status=overdue"
+    },
+    {
+      "id": "n4",
+      "title": "Three possible duplicates",
+      "body": "Merge them to keep reports honest.",
+      "t": 1796090400000,
+      "icon": "users",
+      "tone": "plain",
+      "read": true,
+      "href": "data/records"
+    },
+    {
+      "id": "n5",
+      "title": "Permits granted",
+      "body": "Harborline warehouse 2 can start racking.",
+      "t": 1796115600000,
+      "icon": "check",
+      "tone": "good",
+      "read": true,
+      "href": "projects"
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "label": "A deal over a value moves",
+      "desc": "When any deal above this value changes stage.",
+      "on": true,
+      "value": 50000,
+      "unit": "$"
+    },
+    {
+      "id": "r2",
+      "label": "A client replies",
+      "desc": "The moment a contact answers one of your emails.",
+      "on": true
+    },
+    {
+      "id": "r3",
+      "label": "Invoice overdue",
+      "desc": "The day after an invoice passes its due date.",
+      "on": true
+    },
+    {
+      "id": "r4",
+      "label": "Campaign reply rate",
+      "desc": "When a campaign’s replies pass this share.",
+      "on": false,
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "id": "r5",
+      "label": "Daily agenda",
+      "desc": "Your meetings and calls, every morning at 7:30.",
+      "on": true
+    }
+  ],
+  "devices": [
+    {
+      "id": "v1",
+      "name": "MacBook Pro",
+      "where": "Sacramento, CA",
+      "icon": "laptop",
+      "t": 1796268000000,
+      "current": true
+    },
+    {
+      "id": "v2",
+      "name": "iPhone 16",
+      "where": "Sacramento, CA",
+      "icon": "phone",
+      "t": 1796260800000
+    },
+    {
+      "id": "v3",
+      "name": "iPad Air",
+      "where": "Oakland, CA",
+      "icon": "tablet",
+      "t": 1795836000000
+    }
+  ],
+  "tickets": [
+    {
+      "id": "CL-2207",
+      "t": 1795712400000,
+      "topic": "Pipeline",
+      "subject": "Can a deal belong to two companies?",
+      "status": "answered"
+    }
+  ],
+  "security": {
+    "twoFactor": true,
+    "biometric": false,
+    "loginAlerts": true
+  },
+  "profile": {
+    "name": "Maya Lindqvist",
+    "email": "maya@northlightsolar.co",
+    "phone": "+1 916 555 0188",
+    "city": "Sacramento, CA",
+    "title": "Senior account executive"
+  },
+  "target": 420000
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "first": "Nadia",
+    "last": "Petrova",
+    "title": "Facilities Coordinator",
+    "account": "a3",
+    "email": "nadia.petrova2@mapleryebakeries.com"
+  },
+  {
+    "first": "Samuel",
+    "last": "Achebe",
+    "title": "Energy Analyst",
+    "account": "a8",
+    "email": "samuel.achebe2@soraelectronics.com"
+  },
+  {
+    "first": "Ines",
+    "last": "Varga",
+    "title": "Operations Lead",
+    "account": "a13",
+    "email": "ines.varga2@crescentmall.com"
+  },
+  {
+    "first": "Hugo",
+    "last": "Laurent",
+    "title": "Site Manager",
+    "account": "a2",
+    "email": "hugo.laurent2@harborlinelogistics.com"
+  },
+  {
+    "first": "Mina",
+    "last": "Rahimi",
+    "title": "Procurement Officer",
+    "account": "a7",
+    "email": "mina.rahimi2@riverbendschools.com"
+  },
+  {
+    "first": "Jon",
+    "last": "Eriksen",
+    "title": "Plant Supervisor",
+    "account": "a12",
+    "email": "jon.eriksen2@bellinifurniture.com"
+  }
+]

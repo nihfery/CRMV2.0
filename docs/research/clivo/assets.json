@@ -1,0 +1,176 @@
+[
+  {
+    "source": "/apple-touch-icon.png",
+    "local": "/sites/clivo/apple-touch-icon.png",
+    "type": "image/png",
+    "bytes": 6361
+  },
+  {
+    "source": "/clivo/fonts/oswald/oswald-latin.woff2",
+    "local": "/sites/clivo/fonts/oswald/oswald-latin.woff2",
+    "type": "font/woff2",
+    "bytes": 21412
+  },
+  {
+    "source": "/clivo/fonts/urbanist/urbanist-latin.woff2",
+    "local": "/sites/clivo/fonts/urbanist/urbanist-latin.woff2",
+    "type": "font/woff2",
+    "bytes": 27812
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/aiko.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/aiko.jpg",
+    "type": "image/jpeg",
+    "bytes": 8120
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/amara.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/amara.jpg",
+    "type": "image/jpeg",
+    "bytes": 6504
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/claire.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/claire.jpg",
+    "type": "image/jpeg",
+    "bytes": 10455
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/daniel.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/daniel.jpg",
+    "type": "image/jpeg",
+    "bytes": 7958
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/elliot.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/elliot.jpg",
+    "type": "image/jpeg",
+    "bytes": 9196
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/grace.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/grace.jpg",
+    "type": "image/jpeg",
+    "bytes": 7958
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/hyejin.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/hyejin.jpg",
+    "type": "image/jpeg",
+    "bytes": 9108
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/jonas.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/jonas.jpg",
+    "type": "image/jpeg",
+    "bytes": 6252
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/kenji.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/kenji.jpg",
+    "type": "image/jpeg",
+    "bytes": 7581
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/kwame.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/kwame.jpg",
+    "type": "image/jpeg",
+    "bytes": 9705
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/lena.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/lena.jpg",
+    "type": "image/jpeg",
+    "bytes": 10504
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/leo.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/leo.jpg",
+    "type": "image/jpeg",
+    "bytes": 10387
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/lucia.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/lucia.jpg",
+    "type": "image/jpeg",
+    "bytes": 8259
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/marco.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/marco.jpg",
+    "type": "image/jpeg",
+    "bytes": 8767
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/mateo.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/mateo.jpg",
+    "type": "image/jpeg",
+    "bytes": 7606
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/maya.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/maya.jpg",
+    "type": "image/jpeg",
+    "bytes": 6501
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/omar.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/omar.jpg",
+    "type": "image/jpeg",
+    "bytes": 8666
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/priya.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/priya.jpg",
+    "type": "image/jpeg",
+    "bytes": 7709
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/rafael.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/rafael.jpg",
+    "type": "image/jpeg",
+    "bytes": 8845
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/sana.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/sana.jpg",
+    "type": "image/jpeg",
+    "bytes": 10322
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/sofia.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/sofia.jpg",
+    "type": "image/jpeg",
+    "bytes": 9298
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/theo.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/theo.jpg",
+    "type": "image/jpeg",
+    "bytes": 11011
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/tomas.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/tomas.jpg",
+    "type": "image/jpeg",
+    "bytes": 8564
+  },
+  {
+    "source": "/clivo/photos/356-clivo/people/valeria.jpg",
+    "local": "/sites/clivo/photos/356-clivo/people/valeria.jpg",
+    "type": "image/jpeg",
+    "bytes": 20909
+  },
+  {
+    "source": "/favicon.ico",
+    "local": "/favicon.ico",
+    "type": "image/vnd.microsoft.icon",
+    "bytes": 3470
+  },
+  {
+    "source": "/favicon.svg",
+    "local": "/sites/clivo/favicon.svg",
+    "type": "image/svg+xml",
+    "bytes": 474
+  }
+]

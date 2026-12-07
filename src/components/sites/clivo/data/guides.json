@@ -1,0 +1,47 @@
+[
+  {
+    "topic": "Pipeline",
+    "question": "How do I move a deal to the next stage?",
+    "answer": "Drag its card to another column on Pipeline › Board, or open the deal and press Next stage. Every move is logged in Activity and can be undone from the message at the bottom."
+  },
+  {
+    "topic": "Pipeline",
+    "question": "What is the weighted value?",
+    "answer": "A deal’s value times the odds of its stage: 10% for a new lead up to 80% in negotiation. The Stage funnel on a profile can show either the weighted or the total value."
+  },
+  {
+    "topic": "Pipeline",
+    "question": "What happens when I mark a deal won?",
+    "answer": "It leaves the open pipeline, its close date becomes today and it counts toward this quarter’s won figure, your quota and the revenue chart."
+  },
+  {
+    "topic": "Contacts",
+    "question": "How do I edit someone’s details?",
+    "answer": "Open their profile and press the pencil beside any field in Detailed information. Press Enter to save or Escape to cancel; a bad email or phone is caught before it is saved."
+  },
+  {
+    "topic": "Contacts",
+    "question": "How do I merge two records for the same person?",
+    "answer": "Data › Data health lists likely duplicates. Press Merge to fold the copy into the record you keep; you can undo it straight away."
+  },
+  {
+    "topic": "Contacts",
+    "question": "Can I import a spreadsheet?",
+    "answer": "Yes: Data › Import takes .csv and .xlsx. Each row becomes a lead you own, and the import shows up in the history underneath."
+  },
+  {
+    "topic": "Calendar",
+    "question": "How do I book a site visit?",
+    "answer": "Press + in the rail and pick Meeting or task, or press a day on a profile’s Tasks schedule. Choose Site visit and add the address."
+  },
+  {
+    "topic": "Calendar",
+    "question": "Does Clivo sync with my calendar?",
+    "answer": "Turn on Calendar in Data › Integrations and every meeting, call and visit appears there too."
+  },
+  {
+    "topic": "Account",
+    "question": "How do I change how Clivo looks?",
+    "answer": "Settings › Appearance: light or dark, palette, background, text size, roundness, density and motion. Everything changes at once and is saved for next time."
+  }
+]
